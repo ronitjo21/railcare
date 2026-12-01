@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Temporary files
+tmp/
+temp/
+
+# Local databases and passenger call recordings
+*.db
+*.sqlite
+*.sqlite3
+railcare-api/recordings/*
+!railcare-api/recordings/.gitkeep
